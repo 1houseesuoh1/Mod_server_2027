@@ -14,7 +14,7 @@ worldweaver-21.0.31.jar|https://cdn.modrinth.com/data/R8uGDQpB/versions/KxUUeX9u
 wunderlib-21.0.11.jar|https://cdn.modrinth.com/data/HZmhgdJk/versions/OMcJPqz0/wunderlib-21.0.11.jar
 another_furniture-neoforge-4.0.3.jar|https://cdn.modrinth.com/data/ulloLmqG/versions/cugGiMKt/another_furniture-neoforge-4.0.3.jar
 gtbcs_geomancy_plus-1.1.0-1.21.1.jar|https://mediafilez.forgecdn.net/files/7041/615/gtbcs_geomancy_plus-1.1.0-1.21.1.jar
-wind_spellbooks-1.0.1.jar|https://cdn.modrinth.com/data/nTApwmMc/versions/hOrukM8m/wind_spellbooks-1.0.1.jar
+wind_spellbooks-1.0.5.jar|https://mediafilez.forgecdn.net/files/8485/822/wind_spellbooks-1.0.5.jar
 unusual_furniture-2.0.7+1.21.1-neoforge.jar|https://cdn.modrinth.com/data/MZFE37e3/versions/jfOpaViz/unusual_furniture-2.0.7%2B1.21.1-neoforge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge
 ec_isasb_plugin-1.21.1-1.0.1.jar|https://mediafilez.forgecdn.net/files/6868/552/ec_isasb_plugin-1.21.1-1.0.1.jar
 crawlondemand-1.21-1.21.5-1.2.0+neoforge.jar|https://mediafilez.forgecdn.net/files/7385/448/crawlondemand-1.21-1.21.5-1.2.0%2Bneoforge.jar
