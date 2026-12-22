@@ -22,3 +22,4 @@ emf_compat_takeaseat_neoforge_1.21.1_2.0.1.jar|https://cdn.modrinth.com/data/npI
 mcw-paintings-1.1.0-mc1.21.1neoforge.jar|https://mediafilez.forgecdn.net/files/7845/33/mcw-paintings-1.1.0-mc1.21.1neoforge.jar
 takeaseat-1.0.4-1.21.1-neoforge.jar|https://cdn.modrinth.com/data/Gg7qMzxE/versions/6qDGV9YV/takeaseat-1.0.4-1.21.1-neoforge.jar
 emf_compat_core_neoforge_1.21.1_2.4.0.jar|https://mediafilez.forgecdn.net/files/9524/632/emf_compat_core_neoforge_1.21.1_2.4.0.jar
+entity_model_features-3.3.12-1.21-neoforge.jar|https://mediafilez.forgecdn.net/files/9188/526/entity_model_features-3.3.12-1.21-neoforge.jar
