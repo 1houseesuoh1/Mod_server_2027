@@ -21,3 +21,4 @@ crawlondemand-1.21-1.21.5-1.2.0+neoforge.jar|https://mediafilez.forgecdn.net/fil
 emf_compat_takeaseat_neoforge_1.21.1_2.0.1.jar|https://cdn.modrinth.com/data/npIU8sEo/versions/T2PYkr3K/emf_compat_takeaseat_neoforge_1.21.1_2.0.1.jar
 mcw-paintings-1.1.0-mc1.21.1neoforge.jar|https://mediafilez.forgecdn.net/files/7845/33/mcw-paintings-1.1.0-mc1.21.1neoforge.jar
 takeaseat-1.0.4-1.21.1-neoforge.jar|https://cdn.modrinth.com/data/Gg7qMzxE/versions/6qDGV9YV/takeaseat-1.0.4-1.21.1-neoforge.jar
+emf_compat_core_neoforge_1.21.1_2.4.0.jar|https://mediafilez.forgecdn.net/files/9524/632/emf_compat_core_neoforge_1.21.1_2.4.0.jar
