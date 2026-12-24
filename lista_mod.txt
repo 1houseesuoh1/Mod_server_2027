@@ -23,3 +23,4 @@ mcw-paintings-1.1.0-mc1.21.1neoforge.jar|https://mediafilez.forgecdn.net/files/7
 takeaseat-1.0.4-1.21.1-neoforge.jar|https://cdn.modrinth.com/data/Gg7qMzxE/versions/6qDGV9YV/takeaseat-1.0.4-1.21.1-neoforge.jar
 emf_compat_core_neoforge_1.21.1_2.4.0.jar|https://mediafilez.forgecdn.net/files/9524/632/emf_compat_core_neoforge_1.21.1_2.4.0.jar
 entity_model_features-3.3.12-1.21-neoforge.jar|https://mediafilez.forgecdn.net/files/9188/526/entity_model_features-3.3.12-1.21-neoforge.jar
+arcane_harmony-4.1.0.jar|https://raw.githubusercontent.com/1houseesuoh1/Mod_server_2027/refs/heads/main/arcane_harmony-4.1.0.jar
