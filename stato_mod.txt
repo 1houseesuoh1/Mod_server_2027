@@ -13,3 +13,5 @@ wunderlib-21.0.11.jar [off]
 BetterNether-21.0.32.jar [off]
 BetterEnd-21.0.39.jar [off]
 arcane_harmony-4.2.0.jar [off]
+arcane_harmony-4.2.1.jar [off]
+ 
