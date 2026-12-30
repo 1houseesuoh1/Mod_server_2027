@@ -34,3 +34,4 @@ gametechbcs_spellbooks-3.0.0-1.21.1.jar|https://mediafilez.forgecdn.net/files/63
 hydromancy-neoforge-mc1.21.1-0.2.1.jar|https://mediafilez.forgecdn.net/files/10418/718/hydromancy-neoforge-mc1.21.1-0.2.1.jar
 paladin_spells-1.21.1-1.1.4.jar|https://cdn.modrinth.com/data/JnNkkyFG/versions/QnpXkWUJ/paladin_spells-1.21.1-1.1.4.jar
 entity_texture_features-7.2.7-1.21-neoforge.jar|https://mediafilez.forgecdn.net/files/9420/332/entity_texture_features-7.2.7-1.21-neoforge.jar
+voxy_pulizia-1.0.0.jar|https://raw.githubusercontent.com/1houseesuoh1/Mod_server_2027/refs/heads/main/voxy_pulizia-1.0.0.jar
